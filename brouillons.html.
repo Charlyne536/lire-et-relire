@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les coulisses de mon écriture.">
+    <title>Mes brouillons | Lire & Relire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">Lire & Relire<span>.</span></a>
+
+    <nav class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="oeuvres.html">Mes œuvres</a>
+        <a href="brouillons.html">Mes brouillons</a>
+        <a href="journal.html">À Fleur d'Encre</a>
+        <a href="apropos.html">À propos</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <p class="eyebrow">DANS LES COULISSES DE L'ÉCRITURE</p>
+
+        <h1>Mes brouillons.</h1>
+
+        <p class="intro">
+            Avant de devenir une histoire, chaque texte commence
+            quelque part. Voici quelques aperçus de mon travail
+            d'écriture et de mes projets en cours.
+        </p>
+    </section>
+
+    <section class="section">
+        <p class="eyebrow">LES COULISSES</p>
+        <h2>Un aperçu de mes projets</h2>
+
+        <div class="home-grid">
+
+            <div class="home-card">
+                <h3>Projets en cours</h3>
+                <p>
+                    Des histoires qui prennent forme,
+                    des personnages qui évoluent et des idées
+                    qui deviennent peu à peu des récits.
+                </p>
+                <span>En construction</span>
+            </div>
+
+            <div class="home-card">
+                <h3>Extraits inédits</h3>
+                <p>
+                    Quelques passages de mes brouillons
+                    que je souhaite partager avec mes lecteurs.
+                </p>
+                <span>À découvrir prochainement</span>
+            </div>
+
+            <div class="home-card">
+                <h3>Fragments d'écriture</h3>
+                <p>
+                    Des phrases, des idées et des petits morceaux
+                    d'univers qui ne demandent qu'à grandir.
+                </p>
+                <span>À découvrir prochainement</span>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Lire & Relire · Mon univers littéraire</p>
+</footer>
+
+</body>
+</html>
