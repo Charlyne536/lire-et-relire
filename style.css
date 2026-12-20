@@ -256,6 +256,67 @@ header .menu a {
     white-space: nowrap;
 }
 
+/* CARTES DES ŒUVRES */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.home-card {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    background: #153D47;
+    border: 1px solid #28717A;
+    border-radius: 8px;
+    text-decoration: none !important;
+    color: #FFFFFF !important;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.home-card:hover {
+    transform: translateY(-5px);
+    border-color: #A8DAD2;
+}
+
+.home-card::before {
+    content: "Couverture à ajouter";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 260px;
+    margin-bottom: 22px;
+    background: #102D36;
+    border: 1px solid #28717A;
+    color: #A8DAD2;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.home-card h3 {
+    color: #FFFFFF;
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.home-card p {
+    color: #DCE9E9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.home-card span {
+    color: #A8DAD2;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+
 header .menu nav a:hover {
     color: #A8DAD2 !important;
 }
