@@ -268,6 +268,16 @@ header .menu nav a {
 header .menu summary {
     background: transparent;
 }
+header a:link,
+header a:visited,
+header a:hover,
+header a:active,
+header .logo,
+header .logo span,
+header .menu summary {
+    color: #FFFFFF !important;
+    text-decoration: none !important;
+}
 
 header .menu nav a:hover {
     color: #A8DAD2 !important;
