@@ -57,55 +57,26 @@ header {
 }
 
 .menu {
-    position: relative;
-    font-family: Arial, sans-serif;
-}
-
-.menu summary {
-    list-style: none;
-    cursor: pointer;
-    background: var(--blue-light);
-    color: var(--cream);
-    padding: 12px 18px;
-    border-radius: 5px;
-    font-size: 14px;
-}
-
-.menu summary::-webkit-details-marker {
-    display: none;
-}
-
-.menu summary:hover {
-    background: var(--turquoise);
-    color: var(--blue-dark);
-}
-
-.menu nav {
-    position: absolute;
-    top: 50px;
-    right: 0;
-    width: 210px;
-    padding: 12px;
-    background: var(--blue-main);
-    border: 1px solid rgba(183, 201, 196, 0.2);
-    border-radius: 7px;
     display: flex;
-    flex-direction: column;
-    gap: 5px;
-    z-index: 10;
+    align-items: center;
+    justify-content: space-around;
+    flex: 1;
+    margin-left: 50px;
+    font-family: Arial, sans-serif;
+    gap: 20px;
 }
 
-.menu nav a {
-    color: var(--muted);
-    text-decoration: none;
-    padding: 10px;
-    border-radius: 4px;
+.menu a {
+    color: #FFFFFF !important;
+    text-decoration: none !important;
     font-size: 14px;
+    white-space: nowrap;
+    padding: 10px;
+    transition: color 0.3s;
 }
 
-.menu nav a:hover {
-    color: var(--cream);
-    background: var(--blue-light);
+.menu a:hover {
+    color: #A8DAD2 !important;
 }
 
 /* ACCUEIL */
@@ -236,26 +207,6 @@ footer {
     .section {
         padding: 65px 8%;
     }
-}
-.menu {
-    position: relative;
-}
-
-.menu summary {
-    display: block;
-    cursor: pointer;
-}
-
-.menu[open] summary {
-    display: block;
-}
-
-.menu nav {
-    position: absolute;
-    top: 100%;
-    right: 0;
-    z-index: 100;
-    min-width: 210px;
 }
 /* Couleur des éléments du menu */
 header a,
