@@ -237,3 +237,23 @@ footer {
         padding: 65px 8%;
     }
 }
+.menu {
+    position: relative;
+}
+
+.menu summary {
+    display: block;
+    cursor: pointer;
+}
+
+.menu[open] summary {
+    display: block;
+}
+
+.menu nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 100;
+    min-width: 210px;
+}
