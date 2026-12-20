@@ -56,21 +56,56 @@ header {
     color: var(--turquoise);
 }
 
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
+.menu {
+    position: relative;
+    font-family: Arial, sans-serif;
 }
 
-nav a {
+.menu summary {
+    list-style: none;
+    cursor: pointer;
+    background: var(--blue-light);
+    color: var(--cream);
+    padding: 12px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu summary:hover {
+    background: var(--turquoise);
+    color: var(--blue-dark);
+}
+
+.menu nav {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 210px;
+    padding: 12px;
+    background: var(--blue-main);
+    border: 1px solid rgba(183, 201, 196, 0.2);
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    z-index: 10;
+}
+
+.menu nav a {
     color: var(--muted);
     text-decoration: none;
+    padding: 10px;
+    border-radius: 4px;
     font-size: 14px;
-    transition: color 0.3s;
 }
 
-nav a:hover {
-    color: white;
+.menu nav a:hover {
+    color: var(--cream);
+    background: var(--blue-light);
 }
 
 /* ACCUEIL */
@@ -190,15 +225,8 @@ footer {
 /* VERSION MOBILE */
 
 @media (max-width: 750px) {
-
     header {
-        flex-direction: column;
         padding: 20px;
-    }
-
-    nav {
-        justify-content: center;
-        gap: 15px;
     }
 
     .hero {
@@ -208,5 +236,4 @@ footer {
     .section {
         padding: 65px 8%;
     }
-
 }
