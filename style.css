@@ -278,6 +278,13 @@ header .menu summary {
     color: #FFFFFF !important;
     text-decoration: none !important;
 }
+header a,
+header a:link,
+header a:visited,
+header a:hover,
+header a:active {
+    text-decoration: none !important;
+}
 
 header .menu nav a:hover {
     color: #A8DAD2 !important;
