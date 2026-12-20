@@ -5,13 +5,13 @@
 ================================= */
 
 :root {
-    --blue-dark: #193740;
-    --blue-main: #244B55;
-    --blue-light: #356773;
-    --turquoise: #8FB8B6;
-    --cream: #EAE2D5;
-    --text: #F1EEE8;
-    --muted: #B7C9C4;
+    --blue-dark: #102D36;
+    --blue-main: #153D47;
+    --blue-light: #17616B;
+    --turquoise: #45A5A5;
+    --cream: #FFFFFF;
+    --text: #FFFFFF;
+    --muted: #DCE9E9;
 }
 
 * {
@@ -217,7 +217,7 @@ header {
 footer {
     padding: 30px 12%;
     text-align: center;
-    background: #142D35;
+    background: #0B222A;
     color: var(--muted);
     font-size: 13px;
 }
