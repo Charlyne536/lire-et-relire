@@ -257,3 +257,18 @@ footer {
     z-index: 100;
     min-width: 210px;
 }
+/* Couleur des éléments du menu */
+header a,
+header .logo,
+header .menu summary,
+header .menu nav a {
+    color: #FFFFFF !important;
+}
+
+header .menu summary {
+    background: transparent;
+}
+
+header .menu nav a:hover {
+    color: #A8DAD2 !important;
+}
