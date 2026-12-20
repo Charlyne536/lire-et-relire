@@ -236,6 +236,25 @@ header a:hover,
 header a:active {
     text-decoration: none !important;
 }
+header {
+    width: 100%;
+    padding: 20px 4%;
+}
+
+header .menu {
+    display: flex !important;
+    flex: 1;
+    justify-content: space-evenly !important;
+    align-items: center;
+    margin-left: 35px;
+    gap: 10px;
+}
+
+header .menu a {
+    color: white !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+}
 
 header .menu nav a:hover {
     color: #A8DAD2 !important;
